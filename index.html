@@ -1,0 +1,477 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Manual de Usuario — NDF Saloneros</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="title">Manual de Usuario — NDF Saloneros</div>
+        <div class="subtitle">Guía rápida y clara para saloneros y personal operativo</div>
+      </div>
+      <div class="search">
+        <input id="search" type="search" placeholder="Buscar en el manual (ej. “catálogo”, “mesa”, “pagar”)…" />
+        <span class="pill"><strong>Versión app:</strong> 1.7</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="layout">
+      <aside class="sidebar">
+        <div class="side-head">
+          <div class="h">Contenido</div>
+          <div class="small">Haz clic para ir a cada tema.</div>
+        </div>
+        <nav class="nav">
+          <a href="#inicio" data-target="inicio">Inicio</a>
+          <a href="#primer-uso" data-target="primer-uso">Primer uso (idioma + servidor)</a>
+          <a href="#iniciar-sesion" data-target="iniciar-sesion">Iniciar sesión</a>
+          <a href="#sincronizar" data-target="sincronizar">Sincronizar catálogo</a>
+          <a href="#mesas" data-target="mesas">Áreas y mesas</a>
+          <a href="#tomar-pedido" data-target="tomar-pedido">Tomar pedido</a>
+          <a href="#buscar" data-target="buscar">Buscar productos</a>
+          <a href="#agregar-producto" data-target="agregar-producto">Agregar / editar producto</a>
+          <a href="#confirmar" data-target="confirmar">Confirmar y comendar</a>
+          <a href="#detalle-cuenta" data-target="detalle-cuenta">Detalle de cuenta y pagar</a>
+          <a href="#opciones" data-target="opciones">Menú de opciones</a>
+          <a href="#tips" data-target="tips">Tips y problemas comunes</a>
+        </nav>
+      </aside>
+
+      <main class="main">
+        <section id="inicio" data-nav>
+          <div class="hero">
+            <h1>¿Para qué sirve esta app?</h1>
+            <p>
+              <strong>NDF Saloneros</strong> te permite administrar mesas, tomar pedidos y enviar la comanda al sistema del restaurante.
+              La app está diseñada para ser rápida y sencilla en operación.
+            </p>
+            <div class="meta">
+              <span class="pill"><strong>Requiere servidor</strong> (local o nube)</span>
+              <span class="pill"><strong>Catálogo</strong> debe sincronizarse</span>
+              <span class="pill"><strong>Operación</strong>: Áreas → Mesa → Productos → Confirmar</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-head">
+              <h2>Flujo general</h2>
+              <span class="tag">Resumen</span>
+            </div>
+            <div class="card-body">
+              <ol class="steps">
+                <li>Configura el servidor en <strong>Ajustes</strong> (solo la primera vez).</li>
+                <li>Inicia sesión con tu usuario.</li>
+                <li>Si la app lo solicita, sincroniza el catálogo.</li>
+                <li>Selecciona el área y luego una mesa.</li>
+                <li>Agrega productos y confirma la comanda.</li>
+              </ol>
+              <div class="note">
+                <strong>Nota:</strong> Si el servidor no está configurado, verás un aviso que te envía a <strong>Ajustes</strong>.
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="primer-uso" data-nav>
+          <div class="card">
+            <div class="card-head">
+              <h2>Primer uso: idioma y servidor</h2>
+              <span class="tag">Configuración inicial</span>
+            </div>
+            <div class="card-body">
+              <p>Cuando abras la app por primera vez, verás una pantalla de bienvenida. Pulsa <strong>Continuar</strong> para elegir el idioma.</p>
+              <div class="grid">
+                
+    <div class="figure">
+      <img src="assets/img/LoadingPage.jpeg" alt="Pantalla de bienvenida (Continuar)">
+      <div class="figcap">Pantalla de bienvenida (Continuar)</div>
+    </div>
+    
+                
+    <div class="figure">
+      <img src="assets/img/Elegir-idioma---LoadingPage.jpeg" alt="Seleccionar idioma (Español / English)">
+      <div class="figcap">Seleccionar idioma (Español / English)</div>
+    </div>
+    
+              </div>
+
+              <div class="note">
+                <strong>Importante:</strong> Antes de iniciar sesión, debes configurar la dirección del servidor en <strong>Ajustes</strong>.
+              </div>
+
+              <div class="grid" style="margin-top:12px">
+                
+    <div class="figure">
+      <img src="assets/img/Aviso-ingresar-url-en-Ajustes---LoginPage.jpeg" alt="Aviso: falta configurar servidor (botón Ajustes)">
+      <div class="figcap">Aviso: falta configurar servidor (botón Ajustes)</div>
+    </div>
+    
+                
+    <div class="figure">
+      <img src="assets/img/Ajustes-Page.jpeg" alt="Pantalla Ajustes / Configuración de la app">
+      <div class="figcap">Pantalla Ajustes / Configuración de la app</div>
+    </div>
+    
+              </div>
+
+              <ol class="steps">
+                <li>Entra a <strong>Ajustes</strong>.</li>
+                <li>Selecciona servidor <strong>Local</strong> (icono PC) o <strong>Nube</strong> (icono nube).</li>
+                <li>Ingresa la IP o dominio y pulsa <strong>Aceptar</strong>.</li>
+                <li>Verifica que “Servidor actual” ya muestre un valor.</li>
+              </ol>
+
+              <div class="grid">
+                
+    <div class="figure">
+      <img src="assets/img/Ingrese-url-local---Ajustes-Page.jpeg" alt="Ingresar IP de servidor local (LAN)">
+      <div class="figcap">Ingresar IP de servidor local (LAN)</div>
+    </div>
+    
+                
+    <div class="figure">
+      <img src="assets/img/Ingrese-url-nube---AjustesPage.jpeg" alt="Ingresar servidor en la nube (dominio / URL)">
+      <div class="figcap">Ingresar servidor en la nube (dominio / URL)</div>
+    </div>
+    
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="iniciar-sesion" data-nav>
+          <div class="card">
+            <div class="card-head">
+              <h2>Iniciar sesión</h2>
+              <span class="tag">Acceso</span>
+            </div>
+            <div class="card-body">
+              <p>Luego de configurar el servidor, vuelve a la pantalla de inicio de sesión.</p>
+              <div class="grid">
+                
+    <div class="figure">
+      <img src="assets/img/LoginPage.jpeg" alt="Login: elegir usuario, ingresar contraseña y pulsar Iniciar sesión">
+      <div class="figcap">Login: elegir usuario, ingresar contraseña y pulsar Iniciar sesión</div>
+    </div>
+    
+                
+    <div class="figure">
+      <img src="assets/img/MenuPrincipalPage.jpeg" alt="Al ingresar: menú principal con áreas y mesas">
+      <div class="figcap">Al ingresar: menú principal con áreas y mesas</div>
+    </div>
+    
+              </div>
+              <ol class="steps">
+                <li>Selecciona tu <strong>Usuario</strong>.</li>
+                <li>Escribe tu <strong>Contraseña</strong>.</li>
+                <li>Opcional: usa el icono <span class="kbd">👁</span> para ver/ocultar la contraseña.</li>
+                <li>Pulsa <strong>Iniciar sesión</strong>.</li>
+              </ol>
+            </div>
+          </div>
+        </section>
+
+        <section id="sincronizar" data-nav>
+          <div class="card">
+            <div class="card-head">
+              <h2>Sincronizar catálogo de productos</h2>
+              <span class="tag">Obligatorio la primera vez</span>
+            </div>
+            <div class="card-body">
+              <p>
+                Si la app detecta que no existe catálogo descargado, mostrará un mensaje indicando que debes sincronizar.
+                Esto permite usar el catálogo incluso si la red está lenta o inestable.
+              </p>
+              <div class="grid">
+                
+    <div class="figure">
+      <img src="assets/img/Mensaje-aviso-catalogo---MenuPrincipalPage.jpeg" alt="Aviso: no hay catálogo. Pulsa “Sincronizar ahora”">
+      <div class="figcap">Aviso: no hay catálogo. Pulsa “Sincronizar ahora”</div>
+    </div>
+    
+                
+    <div class="figure">
+      <img src="assets/img/DownloadProductosPage.jpeg" alt="Pantalla de sincronización: progreso, estado y tiempo">
+      <div class="figcap">Pantalla de sincronización: progreso, estado y tiempo</div>
+    </div>
+    
+              </div>
+              <ol class="steps">
+                <li>En el aviso, pulsa <strong>Sincronizar ahora</strong>.</li>
+                <li>En “Sincronizar catálogo”, pulsa <strong>Iniciar sincronización</strong>.</li>
+                <li>Espera a que el estado indique <strong>Descarga completada</strong>.</li>
+                <li>Regresa al menú principal (flecha atrás).</li>
+              </ol>
+            </div>
+          </div>
+        </section>
+
+        <section id="mesas" data-nav>
+          <div class="card">
+            <div class="card-head">
+              <h2>Áreas y mesas</h2>
+              <span class="tag">Menú principal</span>
+            </div>
+            <div class="card-body">
+              <p>
+                En el menú principal eliges el <strong>área</strong> (Afuera, Parqueo, Bar…) y luego seleccionas una <strong>mesa</strong>.
+                Las mesas con cuenta activa pueden mostrar información del cliente.
+              </p>
+              <div class="grid">
+                
+    <div class="figure">
+      <img src="assets/img/MenuPrincipalPage.jpeg" alt="Menú principal: áreas arriba y mesas en cuadrícula">
+      <div class="figcap">Menú principal: áreas arriba y mesas en cuadrícula</div>
+    </div>
+    
+                
+    <div class="figure">
+      <img src="assets/img/MenuPrincipalPage.jpeg" alt="Ejemplo: mesa con cuenta activa (muestra nombre del cliente)">
+      <div class="figcap">Ejemplo: mesa con cuenta activa (muestra nombre del cliente)</div>
+    </div>
+    
+              </div>
+              <div class="note">
+                <small>Si una mesa está ocupada, al entrar podrás ver el detalle y agregar más productos o crear otra cuenta.</small>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="tomar-pedido" data-nav>
+          <div class="card">
+            <div class="card-head">
+              <h2>Tomar pedido (agregar productos)</h2>
+              <span class="tag">Operación</span>
+            </div>
+            <div class="card-body">
+              <p>
+                Al entrar a una mesa verás las categorías y productos disponibles. Pulsa <strong>Agregar</strong> para sumar un producto al pedido.
+              </p>
+              <div class="grid">
+                
+    <div class="figure">
+      <img src="assets/img/MesaSeleccionadaPage.jpeg" alt="Mesa seleccionada: categorías, productos y botón Agregar">
+      <div class="figcap">Mesa seleccionada: categorías, productos y botón Agregar</div>
+    </div>
+    
+                
+    <div class="figure">
+      <img src="assets/img/ProductoSeleccionadoPage.jpeg" alt="Agregar producto: cantidad, observación, extras y acompañamientos">
+      <div class="figcap">Agregar producto: cantidad, observación, extras y acompañamientos</div>
+    </div>
+    
+              </div>
+              <ol class="steps">
+                <li>Selecciona categoría (ej. Bebidas) y subcategoría si aplica.</li>
+                <li>Pulsa <strong>Agregar</strong> en el producto deseado.</li>
+                <li>Configura cantidad, observación y adicionales si aplica.</li>
+                <li>Pulsa <strong>Confirmar</strong>.</li>
+              </ol>
+              <div class="note">
+                <strong>Editar producto:</strong> Si necesitas modificar un producto ya agregado, el formulario es el mismo, solo que aparece con los datos precargados.
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="buscar" data-nav>
+          <div class="card">
+            <div class="card-head">
+              <h2>Buscar productos</h2>
+              <span class="tag">Más rápido</span>
+            </div>
+            <div class="card-body">
+              <p>Usa la búsqueda para encontrar un producto por nombre (ideal cuando el menú es grande).</p>
+              <div class="grid">
+                
+    <div class="figure">
+      <img src="assets/img/Modal-de-Buscar-Productos---MesaSeleccionadaPage.jpeg" alt="Buscar productos: escribir y agregar desde resultados">
+      <div class="figcap">Buscar productos: escribir y agregar desde resultados</div>
+    </div>
+    
+                
+    <div class="figure">
+      <img src="assets/img/MesaSeleccionadaPage.jpeg" alt="Acceso a búsqueda desde la pantalla de la mesa">
+      <div class="figcap">Acceso a búsqueda desde la pantalla de la mesa</div>
+    </div>
+    
+              </div>
+              <ol class="steps">
+                <li>Pulsa el icono de <strong>Buscar</strong> (lupa).</li>
+                <li>Escribe parte del nombre del producto.</li>
+                <li>Pulsa <strong>+</strong> para agregar el producto encontrado.</li>
+              </ol>
+            </div>
+          </div>
+        </section>
+
+        <section id="agregar-producto" data-nav>
+          <div class="card">
+            <div class="card-head">
+              <h2>Agregar / editar producto (detalles)</h2>
+              <span class="tag">Formulario</span>
+            </div>
+            <div class="card-body">
+              <p>En esta pantalla defines los detalles del producto antes de confirmarlo en la cuenta.</p>
+              <div class="grid">
+                
+    <div class="figure">
+      <img src="assets/img/ProductoSeleccionadoPage.jpeg" alt="Detalle de producto: cantidad, observación, extras y acompañamientos">
+      <div class="figcap">Detalle de producto: cantidad, observación, extras y acompañamientos</div>
+    </div>
+    
+                
+    <div class="figure">
+      <img src="assets/img/ConfirmarPage.jpeg" alt="Lista de productos antes de comendar (puedes editar o eliminar)">
+      <div class="figcap">Lista de productos antes de comendar (puedes editar o eliminar)</div>
+    </div>
+    
+              </div>
+              <ol class="steps">
+                <li><strong>Cantidad:</strong> usa <span class="kbd">-</span> y <span class="kbd">+</span>.</li>
+                <li><strong>Observación:</strong> escribe notas (ej. “sin hielo”, “término medio”).</li>
+                <li><strong>Extras/Acompañamientos:</strong> selecciona según corresponda (puede haber límite).</li>
+                <li>Pulsa <strong>Confirmar</strong> para guardar el producto en la cuenta.</li>
+              </ol>
+            </div>
+          </div>
+        </section>
+
+        <section id="confirmar" data-nav>
+          <div class="card">
+            <div class="card-head">
+              <h2>Confirmar y comendar</h2>
+              <span class="tag">Enviar al sistema</span>
+            </div>
+            <div class="card-body">
+              <p>
+                Antes de enviar la comanda, revisa los productos. Aquí puedes <strong>editar</strong> o <strong>eliminar</strong> ítems.
+                Cuando todo esté correcto, pulsa <strong>Comandar</strong>.
+              </p>
+              <div class="grid">
+                
+    <div class="figure">
+      <img src="assets/img/ConfirmarPage.jpeg" alt="Confirmar: datos del cliente + productos (editar/eliminar)">
+      <div class="figcap">Confirmar: datos del cliente + productos (editar/eliminar)</div>
+    </div>
+    
+                
+    <div class="figure">
+      <img src="assets/img/Cuenta-creada.jpeg" alt="Cuenta creada: volver al menú o crear una nueva cuenta en la misma mesa">
+      <div class="figcap">Cuenta creada: volver al menú o crear una nueva cuenta en la misma mesa</div>
+    </div>
+    
+              </div>
+              <ol class="steps">
+                <li>Verifica el cliente (si aplica).</li>
+                <li>Revisa productos y cantidades.</li>
+                <li>Si hace falta, usa <strong>Editar</strong> o <strong>Eliminar</strong>.</li>
+                <li>Pulsa <strong>Comandar</strong>.</li>
+              </ol>
+              <div class="note">
+                <strong>Después de comendar:</strong> la app puede ofrecerte volver al menú o abrir una nueva cuenta en la misma mesa.
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="detalle-cuenta" data-nav>
+          <div class="card">
+            <div class="card-head">
+              <h2>Detalle de cuenta y pagar</h2>
+              <span class="tag">Resumen</span>
+            </div>
+            <div class="card-body">
+              <p>En el detalle de cuenta verás el listado de productos y el resumen de totales (subtotal, servicio, IVA y total).</p>
+              <div class="grid">
+                
+    <div class="figure">
+      <img src="assets/img/DetalleCuentaPage.jpeg" alt="Detalle de cuenta: productos, totales y acciones">
+      <div class="figcap">Detalle de cuenta: productos, totales y acciones</div>
+    </div>
+    
+                
+    <div class="figure">
+      <img src="assets/img/MenuPrincipalPage.jpeg" alt="Al volver: la mesa puede quedar marcada con la cuenta activa">
+      <div class="figcap">Al volver: la mesa puede quedar marcada con la cuenta activa</div>
+    </div>
+    
+              </div>
+              <ol class="steps">
+                <li>Para agregar más productos, usa <strong>+ Productos</strong>.</li>
+                <li>Para dividir o crear otra cuenta, usa <strong>+ Cuenta</strong> (si el flujo del restaurante lo permite).</li>
+                <li>Usa <strong>Previa</strong> para visualizar antes del cobro.</li>
+                <li>Pulsa <strong>Pagar</strong> cuando corresponda.</li>
+              </ol>
+            </div>
+          </div>
+        </section>
+
+        <section id="opciones" data-nav>
+          <div class="card">
+            <div class="card-head">
+              <h2>Menú de opciones</h2>
+              <span class="tag">Herramientas</span>
+            </div>
+            <div class="card-body">
+              <p>Desde el menú (icono ☰) puedes acceder a acciones rápidas como sincronizar, cerrar sesión y cambiar idioma.</p>
+              <div class="grid">
+                
+    <div class="figure">
+      <img src="assets/img/Menu-Opciones---MenuPrincipalPage.jpeg" alt="Menú de opciones: sincronizar, cerrar sesión, logs, configuración, idioma">
+      <div class="figcap">Menú de opciones: sincronizar, cerrar sesión, logs, configuración, idioma</div>
+    </div>
+    
+                
+    <div class="figure">
+      <img src="assets/img/Ajustes-Page.jpeg" alt="Configuración y permisos (incluye país y opciones)">
+      <div class="figcap">Configuración y permisos (incluye país y opciones)</div>
+    </div>
+    
+              </div>
+              <ol class="steps">
+                <li><strong>Sincronizar catálogo:</strong> vuelve a descargar productos si hubo cambios.</li>
+                <li><strong>Cerrar sesión:</strong> sale del usuario actual.</li>
+                <li><strong>Cambiar idioma:</strong> cambia el idioma sin reinstalar.</li>
+              </ol>
+            </div>
+          </div>
+        </section>
+
+        <section id="tips" data-nav>
+          <div class="card">
+            <div class="card-head">
+              <h2>Tips y problemas comunes</h2>
+              <span class="tag">Ayuda rápida</span>
+            </div>
+            <div class="card-body">
+              <ol class="steps">
+                <li><strong>No me deja iniciar sesión:</strong> revisa que el servidor esté configurado en Ajustes y que haya red.</li>
+                <li><strong>No aparecen productos:</strong> sincroniza el catálogo desde el menú de opciones.</li>
+                <li><strong>El producto necesita cambios:</strong> usa <strong>Editar</strong> antes de comendar.</li>
+                <li><strong>Necesito cuentas separadas:</strong> usa la opción de <strong>Nueva cuenta en mesa</strong> cuando esté disponible.</li>
+              </ol>
+              <div class="note">
+                <strong>Recomendación:</strong> Si algo falla en varias tablets/celulares a la vez, normalmente es un tema de servidor o red. Consulta al administrador.
+              </div>
+            </div>
+          </div>
+
+          <div class="footer">
+            Manual de Usuario — NDF Saloneros • Sitio web estático (HTML/CSS/JS) • Generado 2026-02-05
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
